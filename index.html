@@ -35,8 +35,9 @@ a{text-decoration:none}
 .follow{margin-top:24px;padding:24px;text-align:center;border:1px solid #1e3357;border-radius:18px;background:#0b1220}
 .follow h2{margin:0 0 14px}
 .socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.social{padding:11px 18px;border-radius:11px;font-weight:800;color:#fff}
-.tg{background:#1687e8} .fb{background:#1877f2}
+.social{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 18px;border-radius:11px;font-weight:800;color:#fff}
+.socialLogo{width:24px;height:24px;flex:0 0 24px}
+.tg{background:#1687e8}.fb{background:#1877f2}
 .note{margin:18px 0 0;text-align:center;color:#7f90a9;font-size:12px}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.wrap{padding:12px}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:10px;border-radius:14px}.card h2{font-size:18px}.slide{width:170px}}
@@ -204,11 +205,19 @@ a{text-decoration:none}
   <section class="follow">
     <h2><span class="bn">আমাদের অনুসরণ করুন</span></h2>
     <div class="socials">
-      <a class="social tg" href="https://t.me/+n7Zd2imk-7plMTc1" target="_blank" rel="noopener">
-        <span class="bn">Telegram Channel</span>
+      <a class="social tg" href="https://t.me/+n7Zd2imk-7plMTc1" target="_blank" rel="noopener" aria-label="Telegram Channel">
+        <svg class="socialLogo" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="12" fill="currentColor"/>
+          <path d="M5.2 11.65 17.7 6.82c.58-.21 1.08.14.89.99l-2.13 10.03c-.16.71-.58.88-1.17.55l-3.26-2.4-1.57 1.51c-.17.17-.31.31-.64.31l.23-3.32 6.04-5.46c.26-.23-.06-.36-.4-.13l-7.47 4.7-3.22-1.01c-.7-.22-.71-.7.2-.99Z" fill="#1687e8"/>
+        </svg>
+        <span>আমাদের Telegram</span>
       </a>
-      <a class="social fb" href="https://web.facebook.com/digitalqueenbd" target="_blank" rel="noopener">
-        <span class="bn">Facebook</span>
+      <a class="social fb" href="https://web.facebook.com/digitalqueenbd" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg class="socialLogo" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="12" fill="currentColor"/>
+          <path d="M13.45 19v-6h2.05l.31-2.34h-2.36V9.17c0-.68.19-1.14 1.18-1.14h1.26V5.94c-.22-.03-.98-.09-1.86-.09-1.84 0-3.1 1.12-3.1 3.18v1.63H8.85V13h2.08v6h2.52Z" fill="#1877f2"/>
+        </svg>
+        <span>আমাদের Facebook</span>
       </a>
     </div>
   </section>
